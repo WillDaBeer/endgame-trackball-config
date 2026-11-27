@@ -121,7 +121,7 @@
 			display-name = "Extras";
 			DECLARE_ENCODERS;
 			bindings = <
-			    &trans         &trans
+			    &bst_copy      &bst_paste
 			    &bst_cut       &trans
 			    &bst_paste     &trans
 			    &bst_copy      &bst_undo
