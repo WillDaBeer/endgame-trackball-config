@@ -21,8 +21,8 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 #define ZRC_PREFIX DT_PROP(SCALER, zrc_prefix)
 #define ZRC_MAX 255
 
-static const uint8_t step_num[] = {1, 3, 1, 3, 2, 3};
-static const uint8_t step_den[] = {2, 4, 1, 2, 1, 1};
+static const uint8_t step_num[] = {1, 1, 1, 1, 2, 1};
+static const uint8_t step_den[] = {6, 4, 3, 2, 3, 1};
 #define N_STEPS ARRAY_SIZE(step_num)
 
 struct dss_config {

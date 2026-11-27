@@ -1,6 +1,6 @@
 description: |
   Steps the Scroll-layer ball-scroll speed (zip_bistable_scroll_xy_scaler) for the active
-  OS slot through 1/2, 3/4, 1, 3/2, 2, 3 times its default. param1: P2SM_INC or P2SM_DEC.
+  OS slot through 1/6, 1/4, 1/3, 1/2, 2/3, 1 times its default. param1: P2SM_INC or P2SM_DEC.
 
 compatible: "zmk,behavior-dragscroll-speed"
 
