@@ -76,6 +76,20 @@
 			feedback-duration = <65>;
 		};
 
+		bst_shot: bst_shot {
+			compatible = "zmk,behavior-bistable";
+			display-name = "Screenshot of an area (OS-dependent)";
+			#binding-cells = <0>;
+			bindings = <&kp LG(LS(S))>, <&kp LG(LS(N4))>;
+		};
+
+		bst_chat: bst_chat {
+			compatible = "zmk,behavior-bistable";
+			display-name = "Next waiting Claude chat (tmux, Mac only)";
+			#binding-cells = <0>;
+			bindings = <&none>, <&kp LC(LS(HOME))>;
+		};
+
 		bst_desk_prev: bst_desk_prev {
 			compatible = "zmk,behavior-bistable";
 			display-name = "Previous desktop (OS-dependent)";
@@ -121,8 +135,8 @@
 			display-name = "Extras";
 			DECLARE_ENCODERS;
 			bindings = <
-			    &bst_copy      &bst_paste
-			    &bst_cut       &bst_undo
+			    &bst_shot      &kp LC(V)
+			    &bst_cut       &bst_chat
 			    &bst_paste     &trans
 			    &bst_copy      &bst_undo
 
